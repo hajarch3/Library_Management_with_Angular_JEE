@@ -1,0 +1,18 @@
+<div class="form">
+  <input type="text" #titre placeholder="Titre du livre" class="form-control mb-3" />
+  <input type="text" #auteur placeholder="Auteur du livre" class="form-control mb-3" />
+  <input type="text" #genre placeholder="Genre du livre" class="form-control mb-3" />
+  <input
+    type="number"
+    #publicationyear
+    placeholder="Année de publication du livre"
+    class="form-control mb-3"
+  />
+  <input type="file" class="form-control mb-3" (change)="addImage($event)" />
+  <button
+    class="btn btn-outline-primary"
+    (click)="addLivre(titre.value, auteur.value, genre.value, publicationyear.value)"
+  >
+    Ajouter un Livre
+  </button>
+</div>
